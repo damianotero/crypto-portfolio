@@ -1,4 +1,23 @@
-[![Build Status](https://travis-ci.com/damianotero/crypto-portfolio.svg?branch=master)](https://travis-ci.com/damianotero/crypto-portfolio)
-
 # crypto-portfolio
-A simple portfolio for cryptocurrencies to check your balance. Created with Java 11, Spring, SpringSecurity, Thymeleaf, JPA and MySQL. It is hosted in AWS EC2 using Tomcat as a webserver. The prices are retrieved using the API from cryptowatch.ch using REST API.
+
+A web app to track the value of a cryptocurrency portfolio: register, add the coins you hold, and see their current price and total balance.
+
+I built it in 2019-2020 as the final project of my Java training. It is kept here as a record of that work: it is no longer deployed or maintained.
+
+## Stack
+
+- Java 11, Spring Boot 2.1, Spring Security, JDBC
+- MySQL
+- Thymeleaf
+- JUnit, Mockito and AssertJ for tests
+- Gradle
+
+At the time it ran on AWS EC2 with Travis CI, and read prices from the Cryptowatch REST API.
+
+## Configuration
+
+The database password is read from the `DB_PASSWORD` environment variable. The database URL in `application.properties` points to a server that no longer exists: replace it with your own.
+
+## What I'm doing now
+
+I work with AI agents: [damianotero.com](https://damianotero.com)
